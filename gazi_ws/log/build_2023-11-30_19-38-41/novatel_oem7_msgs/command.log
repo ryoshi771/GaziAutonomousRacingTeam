@@ -1,0 +1,6 @@
+Invoking command in '/home/emre/gazi_ws/build/novatel_oem7_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/novatel_oem7_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/novatel_oem7_msgs
+Invoked command in '/home/emre/gazi_ws/build/novatel_oem7_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/novatel_oem7_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/novatel_oem7_msgs
+Invoking command in '/home/emre/gazi_ws/build/novatel_oem7_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/novatel_oem7_msgs -- -j16 -l16
+Invoked command in '/home/emre/gazi_ws/build/novatel_oem7_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/novatel_oem7_msgs -- -j16 -l16
+Invoking command in '/home/emre/gazi_ws/build/novatel_oem7_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/novatel_oem7_msgs
+Invoked command in '/home/emre/gazi_ws/build/novatel_oem7_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/novatel_oem7_msgs

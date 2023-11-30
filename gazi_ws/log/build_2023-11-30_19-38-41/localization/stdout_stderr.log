@@ -1,0 +1,41 @@
+running egg_info
+creating ../../build/localization/localization.egg-info
+writing ../../build/localization/localization.egg-info/PKG-INFO
+writing dependency_links to ../../build/localization/localization.egg-info/dependency_links.txt
+writing entry points to ../../build/localization/localization.egg-info/entry_points.txt
+writing requirements to ../../build/localization/localization.egg-info/requires.txt
+writing top-level names to ../../build/localization/localization.egg-info/top_level.txt
+writing manifest file '../../build/localization/localization.egg-info/SOURCES.txt'
+reading manifest file '../../build/localization/localization.egg-info/SOURCES.txt'
+writing manifest file '../../build/localization/localization.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/emre/gazi_ws/build/localization/build
+creating /home/emre/gazi_ws/build/localization/build/lib
+creating /home/emre/gazi_ws/build/localization/build/lib/localization
+copying localization/control.py -> /home/emre/gazi_ws/build/localization/build/lib/localization
+copying localization/converter.py -> /home/emre/gazi_ws/build/localization/build/lib/localization
+copying localization/__init__.py -> /home/emre/gazi_ws/build/localization/build/lib/localization
+running install
+/usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+  warnings.warn(
+running install_lib
+creating /home/emre/gazi_ws/install/localization/lib/python3.10/site-packages/localization
+copying /home/emre/gazi_ws/build/localization/build/lib/localization/control.py -> /home/emre/gazi_ws/install/localization/lib/python3.10/site-packages/localization
+copying /home/emre/gazi_ws/build/localization/build/lib/localization/converter.py -> /home/emre/gazi_ws/install/localization/lib/python3.10/site-packages/localization
+copying /home/emre/gazi_ws/build/localization/build/lib/localization/__init__.py -> /home/emre/gazi_ws/install/localization/lib/python3.10/site-packages/localization
+byte-compiling /home/emre/gazi_ws/install/localization/lib/python3.10/site-packages/localization/control.py to control.cpython-310.pyc
+byte-compiling /home/emre/gazi_ws/install/localization/lib/python3.10/site-packages/localization/converter.py to converter.cpython-310.pyc
+byte-compiling /home/emre/gazi_ws/install/localization/lib/python3.10/site-packages/localization/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/emre/gazi_ws/install/localization/share/ament_index
+creating /home/emre/gazi_ws/install/localization/share/ament_index/resource_index
+creating /home/emre/gazi_ws/install/localization/share/ament_index/resource_index/packages
+copying resource/localization -> /home/emre/gazi_ws/install/localization/share/ament_index/resource_index/packages
+copying package.xml -> /home/emre/gazi_ws/install/localization/share/localization
+running install_egg_info
+Copying ../../build/localization/localization.egg-info to /home/emre/gazi_ws/install/localization/lib/python3.10/site-packages/localization-0.0.0-py3.10.egg-info
+running install_scripts
+Installing control script to /home/emre/gazi_ws/install/localization/lib/localization
+Installing converter script to /home/emre/gazi_ws/install/localization/lib/localization
+writing list of installed files to '/home/emre/gazi_ws/build/localization/install.log'

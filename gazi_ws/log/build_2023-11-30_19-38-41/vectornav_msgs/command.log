@@ -1,0 +1,6 @@
+Invoking command in '/home/emre/gazi_ws/build/vectornav_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/vectornav_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/vectornav_msgs
+Invoked command in '/home/emre/gazi_ws/build/vectornav_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/vectornav_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/vectornav_msgs
+Invoking command in '/home/emre/gazi_ws/build/vectornav_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/vectornav_msgs -- -j16 -l16
+Invoked command in '/home/emre/gazi_ws/build/vectornav_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/vectornav_msgs -- -j16 -l16
+Invoking command in '/home/emre/gazi_ws/build/vectornav_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/vectornav_msgs
+Invoked command in '/home/emre/gazi_ws/build/vectornav_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/vectornav_msgs

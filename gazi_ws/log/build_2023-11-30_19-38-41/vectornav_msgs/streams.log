@@ -1,0 +1,510 @@
+[0.368s] Invoking command in '/home/emre/gazi_ws/build/vectornav_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/vectornav_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/vectornav_msgs
+[0.435s] -- The C compiler identification is GNU 11.4.0
+[0.512s] -- The CXX compiler identification is GNU 11.4.0
+[0.525s] -- Detecting C compiler ABI info
+[0.624s] -- Detecting C compiler ABI info - done
+[0.632s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.632s] -- Detecting C compile features
+[0.632s] -- Detecting C compile features - done
+[0.636s] -- Detecting CXX compiler ABI info
+[0.745s] -- Detecting CXX compiler ABI info - done
+[0.757s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.757s] -- Detecting CXX compile features
+[0.758s] -- Detecting CXX compile features - done
+[0.760s] -- Found ament_cmake_auto: 1.3.6 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.980s] -- Found Python3: /usr/bin/python3.10 (found version "3.10.12") found components: Interpreter 
+[1.089s] -- Found std_msgs: 4.2.3 (/opt/ros/humble/share/std_msgs/cmake)
+[1.128s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.134s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.143s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.159s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.182s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.258s] -- Found geometry_msgs: 4.2.3 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.748s] -- Found ament_cmake_cppcheck: 0.12.9 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[1.750s] -- Found ament_cmake_cpplint: 0.12.9 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)
+[1.753s] -- Found ament_cmake_uncrustify: 0.12.9 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)
+[1.756s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.247s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.500s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.545s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.548s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.601s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.602s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.602s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.602s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.641s] -- Found PythonExtra: .so  
+[2.764s] -- Found ament_cmake_flake8: 0.12.9 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[2.768s] -- Found ament_cmake_pep257: 0.12.9 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[2.782s] -- Configuring done
+[2.872s] -- Generating done
+[2.876s] -- Build files have been written to: /home/emre/gazi_ws/build/vectornav_msgs
+[2.898s] Invoked command in '/home/emre/gazi_ws/build/vectornav_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/vectornav_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/vectornav_msgs
+[2.900s] Invoking command in '/home/emre/gazi_ws/build/vectornav_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/vectornav_msgs -- -j16 -l16
+[2.978s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.003s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.018s] [  1%] Built target ament_cmake_python_copy_vectornav_msgs
+[3.456s] running egg_info
+[3.457s] creating vectornav_msgs.egg-info
+[3.458s] writing vectornav_msgs.egg-info/PKG-INFO
+[3.458s] writing dependency_links to vectornav_msgs.egg-info/dependency_links.txt
+[3.459s] writing top-level names to vectornav_msgs.egg-info/top_level.txt
+[3.459s] writing manifest file 'vectornav_msgs.egg-info/SOURCES.txt'
+[3.463s] reading manifest file 'vectornav_msgs.egg-info/SOURCES.txt'
+[3.465s] writing manifest file 'vectornav_msgs.egg-info/SOURCES.txt'
+[3.529s] [  1%] Built target ament_cmake_python_build_vectornav_msgs_egg
+[5.939s] [  1%] Built target vectornav_msgs__cpp
+[5.962s] [  2%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[5.962s] [  2%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.964s] [  3%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[6.448s] [  5%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_c.dir/rosidl_generator_c/vectornav_msgs/msg/detail/gps_group__functions.c.o[0m
+[6.448s] [  5%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_c.dir/rosidl_generator_c/vectornav_msgs/msg/detail/common_group__functions.c.o[0m
+[6.448s] [  6%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_c.dir/rosidl_generator_c/vectornav_msgs/msg/detail/time_group__functions.c.o[0m
+[6.451s] [  7%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_c.dir/rosidl_generator_c/vectornav_msgs/msg/detail/imu_group__functions.c.o[0m
+[6.464s] [  8%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_c.dir/rosidl_generator_c/vectornav_msgs/msg/detail/attitude_group__functions.c.o[0m
+[6.486s] [  9%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_c.dir/rosidl_generator_c/vectornav_msgs/msg/detail/ins_group__functions.c.o[0m
+[6.502s] [  9%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_c.dir/rosidl_generator_c/vectornav_msgs/msg/detail/dop__functions.c.o[0m
+[6.505s] [ 11%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_c.dir/rosidl_generator_c/vectornav_msgs/msg/detail/vpe_status__functions.c.o[0m
+[6.506s] [ 10%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_c.dir/rosidl_generator_c/vectornav_msgs/msg/detail/time_utc__functions.c.o[0m
+[6.526s] [ 12%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_c.dir/rosidl_generator_c/vectornav_msgs/msg/detail/time_status__functions.c.o[0m
+[6.534s] [ 13%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_c.dir/rosidl_generator_c/vectornav_msgs/msg/detail/ins_status__functions.c.o[0m
+[6.691s] [ 14%] [32m[1mLinking C shared library libvectornav_msgs__rosidl_generator_c.so[0m
+[6.874s] [ 14%] Built target vectornav_msgs__rosidl_generator_c
+[6.934s] [ 15%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[6.945s] [ 16%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[6.946s] [ 17%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[9.463s] [ 18%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vectornav_msgs/msg/detail/imu_group__type_support.cpp.o[0m
+[9.464s] [ 19%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vectornav_msgs/msg/detail/common_group__type_support.cpp.o[0m
+[9.464s] [ 20%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vectornav_msgs/msg/detail/ins_group__type_support.cpp.o[0m
+[9.466s] [ 20%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vectornav_msgs/msg/detail/time_group__type_support.cpp.o[0m
+[9.468s] [ 21%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vectornav_msgs/msg/detail/time_status__type_support.cpp.o[0m
+[9.473s] [ 22%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vectornav_msgs/msg/detail/gps_group__type_support.cpp.o[0m
+[9.477s] [ 23%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vectornav_msgs/msg/detail/ins_status__type_support.cpp.o[0m
+[9.480s] [ 24%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vectornav_msgs/msg/detail/attitude_group__type_support.cpp.o[0m
+[9.485s] [ 25%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vectornav_msgs/msg/detail/vpe_status__type_support.cpp.o[0m
+[9.489s] [ 26%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vectornav_msgs/msg/detail/time_utc__type_support.cpp.o[0m
+[9.493s] [ 27%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/vectornav_msgs/msg/detail/dop__type_support.cpp.o[0m
+[10.080s] [ 28%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vectornav_msgs/msg/common_group__type_support.cpp.o[0m
+[10.374s] [ 29%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vectornav_msgs/msg/time_group__type_support.cpp.o[0m
+[10.382s] [ 30%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vectornav_msgs/msg/gps_group__type_support.cpp.o[0m
+[10.387s] [ 31%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vectornav_msgs/msg/imu_group__type_support.cpp.o[0m
+[10.389s] [ 32%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vectornav_msgs/msg/ins_group__type_support.cpp.o[0m
+[10.393s] [ 33%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vectornav_msgs/msg/attitude_group__type_support.cpp.o[0m
+[10.399s] [ 34%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vectornav_msgs/msg/time_utc__type_support.cpp.o[0m
+[10.419s] [ 34%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vectornav_msgs/msg/dop__type_support.cpp.o[0m
+[10.444s] [ 35%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vectornav_msgs/msg/common_group__type_support.cpp.o[0m
+[10.460s] [ 36%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vectornav_msgs/msg/time_group__type_support.cpp.o[0m
+[10.461s] [ 37%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vectornav_msgs/msg/detail/dds_fastrtps/common_group__type_support.cpp.o[0m
+[10.484s] [ 38%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vectornav_msgs/msg/detail/dds_fastrtps/time_group__type_support.cpp.o[0m
+[10.490s] [ 38%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vectornav_msgs/msg/imu_group__type_support.cpp.o[0m
+[10.521s] [ 39%] [32m[1mLinking CXX shared library libvectornav_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[10.528s] [ 40%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vectornav_msgs/msg/detail/dds_fastrtps/imu_group__type_support.cpp.o[0m
+[10.551s] [ 41%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vectornav_msgs/msg/vpe_status__type_support.cpp.o[0m
+[10.590s] [ 42%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vectornav_msgs/msg/gps_group__type_support.cpp.o[0m
+[10.798s] [ 43%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vectornav_msgs/msg/attitude_group__type_support.cpp.o[0m
+[10.833s] [ 44%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vectornav_msgs/msg/time_status__type_support.cpp.o[0m
+[10.914s] [ 44%] Built target vectornav_msgs__rosidl_typesupport_introspection_cpp
+[10.989s] [ 45%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vectornav_msgs/msg/ins_group__type_support.cpp.o[0m
+[11.002s] [ 47%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vectornav_msgs/msg/time_utc__type_support.cpp.o[0m
+[11.002s] [ 46%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/vectornav_msgs/msg/ins_status__type_support.cpp.o[0m
+[11.020s] [ 48%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vectornav_msgs/msg/dop__type_support.cpp.o[0m
+[11.055s] [ 49%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vectornav_msgs/msg/detail/dds_fastrtps/attitude_group__type_support.cpp.o[0m
+[11.060s] [ 50%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vectornav_msgs/msg/detail/dds_fastrtps/gps_group__type_support.cpp.o[0m
+[11.103s] [ 51%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vectornav_msgs/msg/detail/dds_fastrtps/ins_group__type_support.cpp.o[0m
+[11.119s] [ 52%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vectornav_msgs/msg/vpe_status__type_support.cpp.o[0m
+[11.124s] [ 54%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vectornav_msgs/msg/time_status__type_support.cpp.o[0m
+[11.125s] [ 54%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vectornav_msgs/msg/detail/dds_fastrtps/time_utc__type_support.cpp.o[0m
+[11.144s] [ 55%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/vectornav_msgs/msg/ins_status__type_support.cpp.o[0m
+[11.203s] [ 56%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vectornav_msgs/msg/detail/dds_fastrtps/dop__type_support.cpp.o[0m
+[11.269s] [ 57%] [32m[1mLinking CXX shared library libvectornav_msgs__rosidl_typesupport_c.so[0m
+[11.307s] [ 58%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vectornav_msgs/msg/detail/dds_fastrtps/vpe_status__type_support.cpp.o[0m
+[11.402s] [ 58%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vectornav_msgs/msg/detail/dds_fastrtps/time_status__type_support.cpp.o[0m
+[11.421s] [ 59%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/vectornav_msgs/msg/detail/dds_fastrtps/ins_status__type_support.cpp.o[0m
+[11.460s] [ 60%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vectornav_msgs/msg/detail/common_group__type_support.c.o[0m
+[11.476s] [ 60%] Built target vectornav_msgs__rosidl_typesupport_c
+[11.492s] [ 61%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vectornav_msgs/msg/detail/time_group__type_support.c.o[0m
+[11.510s] [ 62%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vectornav_msgs/msg/detail/imu_group__type_support.c.o[0m
+[11.562s] [ 63%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vectornav_msgs/msg/detail/gps_group__type_support.c.o[0m
+[11.563s] [ 64%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vectornav_msgs/msg/detail/attitude_group__type_support.c.o[0m
+[11.602s] [ 65%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vectornav_msgs/msg/detail/ins_group__type_support.c.o[0m
+[11.624s] [ 66%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vectornav_msgs/msg/detail/common_group__type_support_c.cpp.o[0m
+[11.632s] [ 66%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vectornav_msgs/msg/detail/time_utc__type_support.c.o[0m
+[11.661s] [ 67%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vectornav_msgs/msg/detail/dop__type_support.c.o[0m
+[11.708s] [ 68%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vectornav_msgs/msg/detail/vpe_status__type_support.c.o[0m
+[11.740s] [ 69%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vectornav_msgs/msg/detail/time_status__type_support.c.o[0m
+[11.753s] [ 70%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vectornav_msgs/msg/detail/time_group__type_support_c.cpp.o[0m
+[11.756s] [ 71%] [32m[1mLinking CXX shared library libvectornav_msgs__rosidl_typesupport_cpp.so[0m
+[11.773s] [ 72%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/vectornav_msgs/msg/detail/ins_status__type_support.c.o[0m
+[11.794s] [ 73%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vectornav_msgs/msg/detail/imu_group__type_support_c.cpp.o[0m
+[11.842s] [ 74%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vectornav_msgs/msg/detail/gps_group__type_support_c.cpp.o[0m
+[11.899s] [ 74%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vectornav_msgs/msg/detail/attitude_group__type_support_c.cpp.o[0m
+[11.909s] [ 75%] [32m[1mLinking C shared library libvectornav_msgs__rosidl_typesupport_introspection_c.so[0m
+[11.936s] [ 76%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vectornav_msgs/msg/detail/ins_group__type_support_c.cpp.o[0m
+[11.938s] [ 76%] Built target vectornav_msgs__rosidl_typesupport_cpp
+[11.989s] [ 77%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vectornav_msgs/msg/detail/dop__type_support_c.cpp.o[0m
+[12.004s] [ 78%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vectornav_msgs/msg/detail/time_utc__type_support_c.cpp.o[0m
+[12.025s] [ 79%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vectornav_msgs/msg/detail/vpe_status__type_support_c.cpp.o[0m
+[12.099s] [ 79%] Built target vectornav_msgs__rosidl_typesupport_introspection_c
+[12.107s] [ 80%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vectornav_msgs/msg/detail/time_status__type_support_c.cpp.o[0m
+[12.171s] [ 81%] [32mBuilding CXX object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/vectornav_msgs/msg/detail/ins_status__type_support_c.cpp.o[0m
+[12.388s] [ 82%] [32m[1mLinking CXX shared library libvectornav_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[12.645s] [ 82%] Built target vectornav_msgs__rosidl_typesupport_fastrtps_cpp
+[12.978s] [ 83%] [32m[1mLinking CXX shared library libvectornav_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[13.179s] [ 83%] Built target vectornav_msgs__rosidl_typesupport_fastrtps_c
+[13.212s] [ 83%] Built target vectornav_msgs
+[13.252s] [ 84%] [34m[1mGenerating Python code for ROS interfaces[0m
+[18.294s] [ 84%] Built target vectornav_msgs__py
+[18.339s] [ 85%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_py.dir/rosidl_generator_py/vectornav_msgs/msg/_common_group_s.c.o[0m
+[18.345s] [ 86%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_py.dir/rosidl_generator_py/vectornav_msgs/msg/_time_group_s.c.o[0m
+[18.358s] [ 87%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_py.dir/rosidl_generator_py/vectornav_msgs/msg/_imu_group_s.c.o[0m
+[18.361s] [ 88%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_py.dir/rosidl_generator_py/vectornav_msgs/msg/_gps_group_s.c.o[0m
+[18.378s] [ 89%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_py.dir/rosidl_generator_py/vectornav_msgs/msg/_attitude_group_s.c.o[0m
+[18.394s] [ 90%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_py.dir/rosidl_generator_py/vectornav_msgs/msg/_time_utc_s.c.o[0m
+[18.406s] [ 91%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_py.dir/rosidl_generator_py/vectornav_msgs/msg/_vpe_status_s.c.o[0m
+[18.406s] [ 92%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_py.dir/rosidl_generator_py/vectornav_msgs/msg/_dop_s.c.o[0m
+[18.410s] [ 92%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_py.dir/rosidl_generator_py/vectornav_msgs/msg/_ins_group_s.c.o[0m
+[18.424s] [ 93%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_py.dir/rosidl_generator_py/vectornav_msgs/msg/_time_status_s.c.o[0m
+[18.452s] [ 94%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_generator_py.dir/rosidl_generator_py/vectornav_msgs/msg/_ins_status_s.c.o[0m
+[18.760s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/vectornav_msgs/libvectornav_msgs__rosidl_generator_py.so[0m
+[18.865s] [ 95%] Built target vectornav_msgs__rosidl_generator_py
+[18.933s] [ 95%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/vectornav_msgs/_vectornav_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[18.949s] [ 96%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/vectornav_msgs/_vectornav_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[18.972s] [ 97%] [32mBuilding C object CMakeFiles/vectornav_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/vectornav_msgs/_vectornav_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[19.276s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/vectornav_msgs/vectornav_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[19.284s] [ 99%] [32m[1mLinking C shared library rosidl_generator_py/vectornav_msgs/vectornav_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[19.351s] [100%] [32m[1mLinking C shared library rosidl_generator_py/vectornav_msgs/vectornav_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[19.480s] [100%] Built target vectornav_msgs__rosidl_typesupport_fastrtps_c__pyext
+[19.529s] [100%] Built target vectornav_msgs__rosidl_typesupport_introspection_c__pyext
+[19.553s] [100%] Built target vectornav_msgs__rosidl_typesupport_c__pyext
+[19.603s] Invoked command in '/home/emre/gazi_ws/build/vectornav_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/vectornav_msgs -- -j16 -l16
+[22.023s] Invoking command in '/home/emre/gazi_ws/build/vectornav_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/vectornav_msgs
+[22.048s] -- Install configuration: ""
+[22.048s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/ament_index/resource_index/rosidl_interfaces/vectornav_msgs
+[22.049s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs
+[22.050s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg
+[22.050s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/time_group.h
+[22.051s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/ins_status.h
+[22.051s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/gps_group.h
+[22.051s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/imu_group.h
+[22.052s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail
+[22.052s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/attitude_group__functions.h
+[22.052s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/attitude_group__functions.c
+[22.053s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_utc__functions.c
+[22.053s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/imu_group__type_support.h
+[22.053s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/vpe_status__functions.c
+[22.053s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/common_group__functions.c
+[22.054s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_status__functions.h
+[22.054s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_utc__struct.h
+[22.054s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/imu_group__functions.c
+[22.055s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/gps_group__struct.h
+[22.055s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_group__functions.c
+[22.055s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_status__functions.h
+[22.056s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/gps_group__type_support.h
+[22.056s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dop__functions.c
+[22.056s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_status__type_support.h
+[22.056s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_group__struct.h
+[22.057s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/imu_group__struct.h
+[22.057s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_utc__type_support.h
+[22.058s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dop__struct.h
+[22.058s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/attitude_group__struct.h
+[22.058s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_group__type_support.h
+[22.059s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/vpe_status__functions.h
+[22.059s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/common_group__functions.h
+[22.059s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_status__struct.h
+[22.060s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/attitude_group__type_support.h
+[22.060s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/imu_group__functions.h
+[22.060s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dop__type_support.h
+[22.061s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_group__type_support.h
+[22.061s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_status__functions.c
+[22.061s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dop__functions.h
+[22.061s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_status__functions.c
+[22.062s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_group__struct.h
+[22.062s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/gps_group__functions.h
+[22.062s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_group__functions.h
+[22.063s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/common_group__type_support.h
+[22.063s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/vpe_status__type_support.h
+[22.063s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/vpe_status__struct.h
+[22.063s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/gps_group__functions.c
+[22.064s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/common_group__struct.h
+[22.064s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_group__functions.h
+[22.065s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_group__functions.c
+[22.065s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_status__type_support.h
+[22.066s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_status__struct.h
+[22.066s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_utc__functions.h
+[22.066s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/time_status.h
+[22.066s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/ins_group.h
+[22.067s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/rosidl_generator_c__visibility_control.h
+[22.067s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/time_utc.h
+[22.067s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/vpe_status.h
+[22.068s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/attitude_group.h
+[22.068s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/common_group.h
+[22.068s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/dop.h
+[22.069s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/environment/library_path.sh
+[22.069s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/environment/library_path.dsv
+[22.069s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_generator_c.so
+[22.071s] -- Set runtime path of "/home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_generator_c.so" to ""
+[22.071s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs
+[22.071s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg
+[22.071s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail
+[22.072s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/attitude_group__rosidl_typesupport_fastrtps_c.h
+[22.072s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_utc__rosidl_typesupport_fastrtps_c.h
+[22.072s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_status__rosidl_typesupport_fastrtps_c.h
+[22.072s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/gps_group__rosidl_typesupport_fastrtps_c.h
+[22.072s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/imu_group__rosidl_typesupport_fastrtps_c.h
+[22.073s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_status__rosidl_typesupport_fastrtps_c.h
+[22.073s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dop__rosidl_typesupport_fastrtps_c.h
+[22.073s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/vpe_status__rosidl_typesupport_fastrtps_c.h
+[22.074s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_group__rosidl_typesupport_fastrtps_c.h
+[22.074s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_group__rosidl_typesupport_fastrtps_c.h
+[22.074s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/common_group__rosidl_typesupport_fastrtps_c.h
+[22.075s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[22.075s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_typesupport_fastrtps_c.so
+[22.076s] -- Set runtime path of "/home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[22.076s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs
+[22.077s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg
+[22.077s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/vpe_status.hpp
+[22.077s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/common_group.hpp
+[22.077s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/imu_group.hpp
+[22.077s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/time_status.hpp
+[22.078s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail
+[22.078s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/common_group__builder.hpp
+[22.078s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/imu_group__builder.hpp
+[22.079s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_utc__struct.hpp
+[22.079s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/attitude_group__struct.hpp
+[22.079s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/vpe_status__traits.hpp
+[22.080s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/imu_group__struct.hpp
+[22.080s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_group__struct.hpp
+[22.080s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/vpe_status__struct.hpp
+[22.081s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dop__struct.hpp
+[22.081s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/common_group__traits.hpp
+[22.081s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/imu_group__traits.hpp
+[22.081s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_group__traits.hpp
+[22.082s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_status__traits.hpp
+[22.082s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_status__struct.hpp
+[22.082s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_utc__builder.hpp
+[22.083s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_group__traits.hpp
+[22.083s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/attitude_group__traits.hpp
+[22.083s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/gps_group__builder.hpp
+[22.084s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/gps_group__traits.hpp
+[22.084s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_group__builder.hpp
+[22.084s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/common_group__struct.hpp
+[22.085s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dop__traits.hpp
+[22.085s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_group__struct.hpp
+[22.088s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dop__builder.hpp
+[22.088s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_status__builder.hpp
+[22.090s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_status__traits.hpp
+[22.090s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_utc__traits.hpp
+[22.091s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/attitude_group__builder.hpp
+[22.091s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_group__builder.hpp
+[22.091s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/vpe_status__builder.hpp
+[22.092s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/gps_group__struct.hpp
+[22.093s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_status__builder.hpp
+[22.093s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_status__struct.hpp
+[22.095s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/dop.hpp
+[22.095s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/gps_group.hpp
+[22.095s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/time_utc.hpp
+[22.096s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/ins_group.hpp
+[22.096s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/attitude_group.hpp
+[22.096s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/time_group.hpp
+[22.097s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/ins_status.hpp
+[22.097s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs
+[22.097s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg
+[22.098s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[22.098s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail
+[22.099s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_group__rosidl_typesupport_fastrtps_cpp.hpp
+[22.099s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_utc__rosidl_typesupport_fastrtps_cpp.hpp
+[22.099s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/gps_group__rosidl_typesupport_fastrtps_cpp.hpp
+[22.100s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/vpe_status__rosidl_typesupport_fastrtps_cpp.hpp
+[22.100s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/common_group__rosidl_typesupport_fastrtps_cpp.hpp
+[22.100s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dds_fastrtps
+[22.100s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_status__rosidl_typesupport_fastrtps_cpp.hpp
+[22.101s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_status__rosidl_typesupport_fastrtps_cpp.hpp
+[22.101s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/imu_group__rosidl_typesupport_fastrtps_cpp.hpp
+[22.101s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/attitude_group__rosidl_typesupport_fastrtps_cpp.hpp
+[22.102s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dop__rosidl_typesupport_fastrtps_cpp.hpp
+[22.102s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_group__rosidl_typesupport_fastrtps_cpp.hpp
+[22.103s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_typesupport_fastrtps_cpp.so
+[22.104s] -- Set runtime path of "/home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[22.104s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs
+[22.104s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg
+[22.104s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail
+[22.104s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/vpe_status__type_support.c
+[22.104s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_status__rosidl_typesupport_introspection_c.h
+[22.105s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_group__rosidl_typesupport_introspection_c.h
+[22.105s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_group__type_support.c
+[22.105s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/vpe_status__rosidl_typesupport_introspection_c.h
+[22.106s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/attitude_group__rosidl_typesupport_introspection_c.h
+[22.106s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dop__type_support.c
+[22.106s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_status__type_support.c
+[22.107s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/gps_group__rosidl_typesupport_introspection_c.h
+[22.107s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_group__type_support.c
+[22.108s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/gps_group__type_support.c
+[22.108s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/imu_group__type_support.c
+[22.108s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_status__rosidl_typesupport_introspection_c.h
+[22.109s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_utc__rosidl_typesupport_introspection_c.h
+[22.109s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/common_group__type_support.c
+[22.109s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/attitude_group__type_support.c
+[22.110s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dop__rosidl_typesupport_introspection_c.h
+[22.110s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_status__type_support.c
+[22.110s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/common_group__rosidl_typesupport_introspection_c.h
+[22.111s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_group__rosidl_typesupport_introspection_c.h
+[22.111s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/imu_group__rosidl_typesupport_introspection_c.h
+[22.111s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_utc__type_support.c
+[22.112s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[22.112s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_typesupport_introspection_c.so
+[22.113s] -- Set runtime path of "/home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_typesupport_introspection_c.so" to ""
+[22.113s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_typesupport_c.so
+[22.114s] -- Set runtime path of "/home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_typesupport_c.so" to ""
+[22.114s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs
+[22.114s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg
+[22.115s] -- Up-to-date: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail
+[22.115s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/common_group__type_support.cpp
+[22.115s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_group__type_support.cpp
+[22.115s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/vpe_status__type_support.cpp
+[22.116s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_status__type_support.cpp
+[22.116s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/imu_group__rosidl_typesupport_introspection_cpp.hpp
+[22.116s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/gps_group__rosidl_typesupport_introspection_cpp.hpp
+[22.116s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dop__type_support.cpp
+[22.117s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/attitude_group__type_support.cpp
+[22.117s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/vpe_status__rosidl_typesupport_introspection_cpp.hpp
+[22.117s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_status__rosidl_typesupport_introspection_cpp.hpp
+[22.118s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_status__type_support.cpp
+[22.118s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_group__rosidl_typesupport_introspection_cpp.hpp
+[22.118s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_utc__rosidl_typesupport_introspection_cpp.hpp
+[22.119s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/common_group__rosidl_typesupport_introspection_cpp.hpp
+[22.119s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_group__rosidl_typesupport_introspection_cpp.hpp
+[22.119s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/attitude_group__rosidl_typesupport_introspection_cpp.hpp
+[22.119s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/imu_group__type_support.cpp
+[22.120s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/dop__rosidl_typesupport_introspection_cpp.hpp
+[22.120s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/gps_group__type_support.cpp
+[22.120s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_group__type_support.cpp
+[22.121s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/time_utc__type_support.cpp
+[22.121s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/include/vectornav_msgs/vectornav_msgs/msg/detail/ins_status__rosidl_typesupport_introspection_cpp.hpp
+[22.121s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_typesupport_introspection_cpp.so
+[22.122s] -- Set runtime path of "/home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[22.123s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_typesupport_cpp.so
+[22.123s] -- Set runtime path of "/home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_typesupport_cpp.so" to ""
+[22.124s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/environment/pythonpath.sh
+[22.124s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/environment/pythonpath.dsv
+[22.124s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs-3.0.0-py3.10.egg-info
+[22.125s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs-3.0.0-py3.10.egg-info/dependency_links.txt
+[22.125s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs-3.0.0-py3.10.egg-info/PKG-INFO
+[22.125s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs-3.0.0-py3.10.egg-info/top_level.txt
+[22.125s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs-3.0.0-py3.10.egg-info/SOURCES.txt
+[22.126s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs
+[22.126s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/vectornav_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[22.127s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/_vectornav_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[22.127s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/libvectornav_msgs__rosidl_generator_py.so
+[22.128s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/vectornav_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[22.128s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/__init__.py
+[22.128s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/_vectornav_msgs_s.ep.rosidl_typesupport_c.c
+[22.129s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/_vectornav_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[22.129s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg
+[22.129s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_time_status.py
+[22.130s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_ins_group.py
+[22.130s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_common_group_s.c
+[22.131s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_imu_group.py
+[22.131s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_time_status_s.c
+[22.132s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_time_utc_s.c
+[22.132s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_attitude_group.py
+[22.133s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_imu_group_s.c
+[22.133s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_time_utc.py
+[22.133s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_attitude_group_s.c
+[22.134s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_ins_group_s.c
+[22.134s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_dop_s.c
+[22.134s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/__init__.py
+[22.135s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_ins_status_s.c
+[22.135s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_time_group_s.c
+[22.135s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_gps_group.py
+[22.136s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_vpe_status_s.c
+[22.136s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_common_group.py
+[22.136s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_dop.py
+[22.137s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_ins_status.py
+[22.137s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_vpe_status.py
+[22.137s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_gps_group_s.c
+[22.138s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_time_group.py
+[22.138s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/vectornav_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[22.259s] Listing '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs'...
+[22.259s] Compiling '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/__init__.py'...
+[22.259s] Listing '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg'...
+[22.259s] Compiling '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/__init__.py'...
+[22.259s] Compiling '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_attitude_group.py'...
+[22.259s] Compiling '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_common_group.py'...
+[22.260s] Compiling '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_dop.py'...
+[22.260s] Compiling '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_gps_group.py'...
+[22.260s] Compiling '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_imu_group.py'...
+[22.260s] Compiling '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_ins_group.py'...
+[22.260s] Compiling '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_ins_status.py'...
+[22.260s] Compiling '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_time_group.py'...
+[22.261s] Compiling '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_time_status.py'...
+[22.261s] Compiling '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_time_utc.py'...
+[22.261s] Compiling '/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/msg/_vpe_status.py'...
+[22.273s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/vectornav_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[22.274s] -- Set runtime path of "/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/vectornav_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[22.275s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/vectornav_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[22.276s] -- Set runtime path of "/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/vectornav_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[22.277s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/vectornav_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[22.278s] -- Set runtime path of "/home/emre/gazi_ws/install/vectornav_msgs/local/lib/python3.10/dist-packages/vectornav_msgs/vectornav_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[22.279s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_generator_py.so
+[22.280s] -- Set runtime path of "/home/emre/gazi_ws/install/vectornav_msgs/lib/libvectornav_msgs__rosidl_generator_py.so" to ""
+[22.280s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/CommonGroup.idl
+[22.281s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/TimeGroup.idl
+[22.282s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/ImuGroup.idl
+[22.282s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/GpsGroup.idl
+[22.283s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/AttitudeGroup.idl
+[22.284s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/InsGroup.idl
+[22.284s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/TimeUTC.idl
+[22.285s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/DOP.idl
+[22.285s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/VpeStatus.idl
+[22.286s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/TimeStatus.idl
+[22.287s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/InsStatus.idl
+[22.287s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/CommonGroup.msg
+[22.288s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/TimeGroup.msg
+[22.289s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/ImuGroup.msg
+[22.289s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/GpsGroup.msg
+[22.290s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/AttitudeGroup.msg
+[22.290s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/InsGroup.msg
+[22.295s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/TimeUTC.msg
+[22.296s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/DOP.msg
+[22.297s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/VpeStatus.msg
+[22.298s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/TimeStatus.msg
+[22.298s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/msg/InsStatus.msg
+[22.299s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/ament_index/resource_index/package_run_dependencies/vectornav_msgs
+[22.300s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/ament_index/resource_index/parent_prefix_path/vectornav_msgs
+[22.301s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/environment/ament_prefix_path.sh
+[22.301s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/environment/ament_prefix_path.dsv
+[22.302s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/environment/path.sh
+[22.303s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/environment/path.dsv
+[22.303s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/local_setup.bash
+[22.304s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/local_setup.sh
+[22.305s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/local_setup.zsh
+[22.305s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/local_setup.dsv
+[22.306s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/package.dsv
+[22.307s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/ament_index/resource_index/packages/vectornav_msgs
+[22.307s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/export_vectornav_msgs__rosidl_generator_cExport.cmake
+[22.308s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/export_vectornav_msgs__rosidl_generator_cExport-noconfig.cmake
+[22.309s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/export_vectornav_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[22.310s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/export_vectornav_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[22.310s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/export_vectornav_msgs__rosidl_generator_cppExport.cmake
+[22.311s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/export_vectornav_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[22.311s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/export_vectornav_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[22.312s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/vectornav_msgs__rosidl_typesupport_introspection_cExport.cmake
+[22.313s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/vectornav_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[22.313s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/vectornav_msgs__rosidl_typesupport_cExport.cmake
+[22.314s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/vectornav_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[22.314s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/vectornav_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[22.315s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/vectornav_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[22.316s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/vectornav_msgs__rosidl_typesupport_cppExport.cmake
+[22.316s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/vectornav_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[22.317s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/export_vectornav_msgs__rosidl_generator_pyExport.cmake
+[22.317s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/export_vectornav_msgs__rosidl_generator_pyExport-noconfig.cmake
+[22.318s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/rosidl_cmake-extras.cmake
+[22.319s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[22.319s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[22.320s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[22.320s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[22.321s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[22.322s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[22.322s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/vectornav_msgsConfig.cmake
+[22.323s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/cmake/vectornav_msgsConfig-version.cmake
+[22.323s] -- Installing: /home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/package.xml
+[22.338s] Invoked command in '/home/emre/gazi_ws/build/vectornav_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/vectornav_msgs

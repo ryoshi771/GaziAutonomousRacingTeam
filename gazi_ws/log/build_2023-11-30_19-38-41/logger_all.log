@@ -1,0 +1,436 @@
+[0.981s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.981s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7f27f2183280>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f27f2181210>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f27f2181210>>)
+[1.027s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.027s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.027s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.027s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.027s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.028s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.028s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/emre/gazi_ws'
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.041s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(src/localization) by extensions ['ignore', 'ignore_ament_install']
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(src/localization) by extension 'ignore'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(src/localization) by extension 'ignore_ament_install'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(src/localization) by extensions ['colcon_pkg']
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(src/localization) by extension 'colcon_pkg'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(src/localization) by extensions ['colcon_meta']
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(src/localization) by extension 'colcon_meta'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(src/localization) by extensions ['ros']
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(src/localization) by extension 'ros'
+[1.044s] DEBUG:colcon.colcon_core.package_identification:Package 'src/localization' with type 'ros.ament_python' and name 'localization'
+[1.044s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extensions ['ignore', 'ignore_ament_install']
+[1.044s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extension 'ignore'
+[1.044s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extension 'ignore_ament_install'
+[1.044s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extensions ['colcon_pkg']
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extension 'colcon_pkg'
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extensions ['colcon_meta']
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extension 'colcon_meta'
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extensions ['ros']
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extension 'ros'
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extensions ['cmake', 'python']
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extension 'cmake'
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extension 'python'
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extensions ['python_setup_py']
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main) by extension 'python_setup_py'
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/autonoma_msgs) by extensions ['ignore', 'ignore_ament_install']
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/autonoma_msgs) by extension 'ignore'
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/autonoma_msgs) by extension 'ignore_ament_install'
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/autonoma_msgs) by extensions ['colcon_pkg']
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/autonoma_msgs) by extension 'colcon_pkg'
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/autonoma_msgs) by extensions ['colcon_meta']
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/autonoma_msgs) by extension 'colcon_meta'
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/autonoma_msgs) by extensions ['ros']
+[1.045s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/autonoma_msgs) by extension 'ros'
+[1.046s] DEBUG:colcon.colcon_core.package_identification:Package 'src/sim-msgs-main/autonoma_msgs' with type 'ros.ament_cmake' and name 'autonoma_msgs'
+[1.046s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/can_msgs) by extensions ['ignore', 'ignore_ament_install']
+[1.046s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/can_msgs) by extension 'ignore'
+[1.046s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/can_msgs) by extension 'ignore_ament_install'
+[1.046s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/can_msgs) by extensions ['colcon_pkg']
+[1.046s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/can_msgs) by extension 'colcon_pkg'
+[1.046s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/can_msgs) by extensions ['colcon_meta']
+[1.046s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/can_msgs) by extension 'colcon_meta'
+[1.046s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/can_msgs) by extensions ['ros']
+[1.046s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/can_msgs) by extension 'ros'
+[1.047s] DEBUG:colcon.colcon_core.package_identification:Package 'src/sim-msgs-main/can_msgs' with type 'ros.ament_cmake' and name 'can_msgs'
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/novatel_oem7_msgs) by extensions ['ignore', 'ignore_ament_install']
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/novatel_oem7_msgs) by extension 'ignore'
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/novatel_oem7_msgs) by extension 'ignore_ament_install'
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/novatel_oem7_msgs) by extensions ['colcon_pkg']
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/novatel_oem7_msgs) by extension 'colcon_pkg'
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/novatel_oem7_msgs) by extensions ['colcon_meta']
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/novatel_oem7_msgs) by extension 'colcon_meta'
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/novatel_oem7_msgs) by extensions ['ros']
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/novatel_oem7_msgs) by extension 'ros'
+[1.048s] DEBUG:colcon.colcon_core.package_identification:Package 'src/sim-msgs-main/novatel_oem7_msgs' with type 'ros.ament_cmake' and name 'novatel_oem7_msgs'
+[1.048s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/vectornav_msgs) by extensions ['ignore', 'ignore_ament_install']
+[1.048s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/vectornav_msgs) by extension 'ignore'
+[1.048s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/vectornav_msgs) by extension 'ignore_ament_install'
+[1.048s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/vectornav_msgs) by extensions ['colcon_pkg']
+[1.048s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/vectornav_msgs) by extension 'colcon_pkg'
+[1.048s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/vectornav_msgs) by extensions ['colcon_meta']
+[1.048s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/vectornav_msgs) by extension 'colcon_meta'
+[1.049s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/vectornav_msgs) by extensions ['ros']
+[1.049s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim-msgs-main/vectornav_msgs) by extension 'ros'
+[1.049s] DEBUG:colcon.colcon_core.package_identification:Package 'src/sim-msgs-main/vectornav_msgs' with type 'ros.ament_cmake' and name 'vectornav_msgs'
+[1.050s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.050s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.050s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.050s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.050s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.175s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 270 installed packages in /opt/ros/humble
+[1.177s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'autonoma_msgs' build argument 'cmake_args' from command line to 'None'
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'autonoma_msgs' build argument 'cmake_target' from command line to 'None'
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'autonoma_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'autonoma_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'autonoma_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'autonoma_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'autonoma_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'autonoma_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[1.266s] Level 5:colcon.colcon_core.verb:set package 'autonoma_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.267s] DEBUG:colcon.colcon_core.verb:Building package 'autonoma_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/emre/gazi_ws/build/autonoma_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/emre/gazi_ws/install/autonoma_msgs', 'merge_install': False, 'path': '/home/emre/gazi_ws/src/sim-msgs-main/autonoma_msgs', 'symlink_install': False, 'test_result_base': None}
+[1.280s] Level 5:colcon.colcon_core.verb:set package 'can_msgs' build argument 'cmake_args' from command line to 'None'
+[1.280s] Level 5:colcon.colcon_core.verb:set package 'can_msgs' build argument 'cmake_target' from command line to 'None'
+[1.280s] Level 5:colcon.colcon_core.verb:set package 'can_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.280s] Level 5:colcon.colcon_core.verb:set package 'can_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[1.280s] Level 5:colcon.colcon_core.verb:set package 'can_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[1.280s] Level 5:colcon.colcon_core.verb:set package 'can_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[1.280s] Level 5:colcon.colcon_core.verb:set package 'can_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[1.280s] Level 5:colcon.colcon_core.verb:set package 'can_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[1.280s] Level 5:colcon.colcon_core.verb:set package 'can_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.280s] DEBUG:colcon.colcon_core.verb:Building package 'can_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/emre/gazi_ws/build/can_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/emre/gazi_ws/install/can_msgs', 'merge_install': False, 'path': '/home/emre/gazi_ws/src/sim-msgs-main/can_msgs', 'symlink_install': False, 'test_result_base': None}
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'localization' build argument 'cmake_args' from command line to 'None'
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'localization' build argument 'cmake_target' from command line to 'None'
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'localization' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'localization' build argument 'cmake_clean_cache' from command line to 'False'
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'localization' build argument 'cmake_clean_first' from command line to 'False'
+[1.295s] Level 5:colcon.colcon_core.verb:set package 'localization' build argument 'cmake_force_configure' from command line to 'False'
+[1.295s] Level 5:colcon.colcon_core.verb:set package 'localization' build argument 'ament_cmake_args' from command line to 'None'
+[1.295s] Level 5:colcon.colcon_core.verb:set package 'localization' build argument 'catkin_cmake_args' from command line to 'None'
+[1.295s] Level 5:colcon.colcon_core.verb:set package 'localization' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.295s] DEBUG:colcon.colcon_core.verb:Building package 'localization' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/emre/gazi_ws/build/localization', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/emre/gazi_ws/install/localization', 'merge_install': False, 'path': '/home/emre/gazi_ws/src/localization', 'symlink_install': False, 'test_result_base': None}
+[1.308s] Level 5:colcon.colcon_core.verb:set package 'novatel_oem7_msgs' build argument 'cmake_args' from command line to 'None'
+[1.308s] Level 5:colcon.colcon_core.verb:set package 'novatel_oem7_msgs' build argument 'cmake_target' from command line to 'None'
+[1.308s] Level 5:colcon.colcon_core.verb:set package 'novatel_oem7_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.308s] Level 5:colcon.colcon_core.verb:set package 'novatel_oem7_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[1.308s] Level 5:colcon.colcon_core.verb:set package 'novatel_oem7_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[1.308s] Level 5:colcon.colcon_core.verb:set package 'novatel_oem7_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[1.308s] Level 5:colcon.colcon_core.verb:set package 'novatel_oem7_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[1.308s] Level 5:colcon.colcon_core.verb:set package 'novatel_oem7_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[1.308s] Level 5:colcon.colcon_core.verb:set package 'novatel_oem7_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.309s] DEBUG:colcon.colcon_core.verb:Building package 'novatel_oem7_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/emre/gazi_ws/build/novatel_oem7_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/emre/gazi_ws/install/novatel_oem7_msgs', 'merge_install': False, 'path': '/home/emre/gazi_ws/src/sim-msgs-main/novatel_oem7_msgs', 'symlink_install': False, 'test_result_base': None}
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'vectornav_msgs' build argument 'cmake_args' from command line to 'None'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'vectornav_msgs' build argument 'cmake_target' from command line to 'None'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'vectornav_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'vectornav_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'vectornav_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'vectornav_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'vectornav_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'vectornav_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[1.322s] Level 5:colcon.colcon_core.verb:set package 'vectornav_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.322s] DEBUG:colcon.colcon_core.verb:Building package 'vectornav_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/emre/gazi_ws/build/vectornav_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/emre/gazi_ws/install/vectornav_msgs', 'merge_install': False, 'path': '/home/emre/gazi_ws/src/sim-msgs-main/vectornav_msgs', 'symlink_install': False, 'test_result_base': None}
+[1.335s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.350s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.351s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/emre/gazi_ws/src/sim-msgs-main/autonoma_msgs' with build type 'ament_cmake'
+[1.351s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/emre/gazi_ws/src/sim-msgs-main/autonoma_msgs'
+[1.365s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.365s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.365s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.390s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/emre/gazi_ws/src/sim-msgs-main/can_msgs' with build type 'ament_cmake'
+[1.390s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/emre/gazi_ws/src/sim-msgs-main/can_msgs'
+[1.401s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.401s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.425s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/emre/gazi_ws/src/localization' with build type 'ament_python'
+[1.425s] Level 1:colcon.colcon_core.shell:create_environment_hook('localization', 'ament_prefix_path')
+[1.437s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/localization/share/localization/hook/ament_prefix_path.ps1'
+[1.438s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/localization/share/localization/hook/ament_prefix_path.dsv'
+[1.438s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/localization/share/localization/hook/ament_prefix_path.sh'
+[1.450s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.450s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.475s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/emre/gazi_ws/src/sim-msgs-main/novatel_oem7_msgs' with build type 'ament_cmake'
+[1.476s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/emre/gazi_ws/src/sim-msgs-main/novatel_oem7_msgs'
+[1.488s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.488s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.513s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/emre/gazi_ws/src/sim-msgs-main/vectornav_msgs' with build type 'ament_cmake'
+[1.513s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/emre/gazi_ws/src/sim-msgs-main/vectornav_msgs'
+[1.525s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.525s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.554s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emre/gazi_ws/build/autonoma_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/autonoma_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/autonoma_msgs
+[1.557s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emre/gazi_ws/build/can_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/can_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/can_msgs
+[1.829s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/emre/gazi_ws/src/localization'
+[1.843s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.843s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.875s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emre/gazi_ws/build/novatel_oem7_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/novatel_oem7_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/novatel_oem7_msgs
+[1.882s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emre/gazi_ws/build/vectornav_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/vectornav_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/vectornav_msgs
+[2.294s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emre/gazi_ws/src/localization': PYTHONPATH=/home/emre/gazi_ws/build/localization/prefix_override:/home/emre/gazi_ws/install/localization/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/localization build --build-base /home/emre/gazi_ws/build/localization/build install --record /home/emre/gazi_ws/build/localization/install.log --single-version-externally-managed
+[2.700s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emre/gazi_ws/src/localization' returned '0': PYTHONPATH=/home/emre/gazi_ws/build/localization/prefix_override:/home/emre/gazi_ws/install/localization/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/localization build --build-base /home/emre/gazi_ws/build/localization/build install --record /home/emre/gazi_ws/build/localization/install.log --single-version-externally-managed
+[2.725s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/localization' for CMake module files
+[2.726s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/localization' for CMake config files
+[2.727s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/localization/lib'
+[2.727s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/localization/bin'
+[2.727s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/localization/lib/pkgconfig/localization.pc'
+[2.728s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/localization/lib/python3.10/site-packages'
+[2.728s] Level 1:colcon.colcon_core.shell:create_environment_hook('localization', 'pythonpath')
+[2.775s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/localization/share/localization/hook/pythonpath.ps1'
+[2.775s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/localization/share/localization/hook/pythonpath.dsv'
+[2.776s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/localization/share/localization/hook/pythonpath.sh'
+[2.777s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/localization/bin'
+[2.777s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(localization)
+[2.800s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/localization/share/localization/package.ps1'
+[2.801s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emre/gazi_ws/install/localization/share/localization/package.dsv'
+[2.802s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/localization/share/localization/package.sh'
+[2.803s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/localization/share/localization/package.bash'
+[2.804s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/localization/share/localization/package.zsh'
+[2.804s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emre/gazi_ws/install/localization/share/colcon-core/packages/localization)
+[3.688s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emre/gazi_ws/build/can_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/can_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/can_msgs
+[3.690s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emre/gazi_ws/build/can_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/can_msgs -- -j16 -l16
+[3.776s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emre/gazi_ws/build/autonoma_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/autonoma_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/autonoma_msgs
+[3.779s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emre/gazi_ws/build/autonoma_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/autonoma_msgs -- -j16 -l16
+[4.411s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emre/gazi_ws/build/vectornav_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/vectornav_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/vectornav_msgs
+[4.414s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emre/gazi_ws/build/vectornav_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/vectornav_msgs -- -j16 -l16
+[4.786s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emre/gazi_ws/build/novatel_oem7_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/emre/gazi_ws/src/sim-msgs-main/novatel_oem7_msgs -DCMAKE_INSTALL_PREFIX=/home/emre/gazi_ws/install/novatel_oem7_msgs
+[4.788s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emre/gazi_ws/build/novatel_oem7_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/novatel_oem7_msgs -- -j16 -l16
+[6.966s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emre/gazi_ws/build/can_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/can_msgs -- -j16 -l16
+[7.087s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emre/gazi_ws/build/can_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/can_msgs
+[7.211s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(can_msgs)
+[7.212s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emre/gazi_ws/build/can_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/can_msgs
+[7.244s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs' for CMake module files
+[7.247s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs' for CMake config files
+[7.248s] Level 1:colcon.colcon_core.shell:create_environment_hook('can_msgs', 'cmake_prefix_path')
+[7.276s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/hook/cmake_prefix_path.ps1'
+[7.277s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/hook/cmake_prefix_path.dsv'
+[7.278s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/hook/cmake_prefix_path.sh'
+[7.279s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs/lib'
+[7.279s] Level 1:colcon.colcon_core.shell:create_environment_hook('can_msgs', 'ld_library_path_lib')
+[7.309s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/hook/ld_library_path_lib.ps1'
+[7.309s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/hook/ld_library_path_lib.dsv'
+[7.310s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/hook/ld_library_path_lib.sh'
+[7.310s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs/bin'
+[7.311s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs/lib/pkgconfig/can_msgs.pc'
+[7.311s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs/lib/python3.10/site-packages'
+[7.311s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs/bin'
+[7.339s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/package.ps1'
+[7.340s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/package.dsv'
+[7.341s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/package.sh'
+[7.342s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/package.bash'
+[7.342s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/package.zsh'
+[7.342s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emre/gazi_ws/install/can_msgs/share/colcon-core/packages/can_msgs)
+[7.500s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(can_msgs)
+[7.527s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs' for CMake module files
+[7.528s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs' for CMake config files
+[7.528s] Level 1:colcon.colcon_core.shell:create_environment_hook('can_msgs', 'cmake_prefix_path')
+[7.553s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/hook/cmake_prefix_path.ps1'
+[7.554s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/hook/cmake_prefix_path.dsv'
+[7.554s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/hook/cmake_prefix_path.sh'
+[7.555s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs/lib'
+[7.555s] Level 1:colcon.colcon_core.shell:create_environment_hook('can_msgs', 'ld_library_path_lib')
+[7.578s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/hook/ld_library_path_lib.ps1'
+[7.579s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/hook/ld_library_path_lib.dsv'
+[7.579s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/hook/ld_library_path_lib.sh'
+[7.580s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs/bin'
+[7.580s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs/lib/pkgconfig/can_msgs.pc'
+[7.580s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs/lib/python3.10/site-packages'
+[7.581s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/can_msgs/bin'
+[7.605s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/package.ps1'
+[7.606s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/package.dsv'
+[7.607s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/package.sh'
+[7.607s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/package.bash'
+[7.608s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/can_msgs/share/can_msgs/package.zsh'
+[7.609s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emre/gazi_ws/install/can_msgs/share/colcon-core/packages/can_msgs)
+[16.889s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emre/gazi_ws/build/autonoma_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/autonoma_msgs -- -j16 -l16
+[17.162s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emre/gazi_ws/build/autonoma_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/autonoma_msgs
+[17.338s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(autonoma_msgs)
+[17.339s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emre/gazi_ws/build/autonoma_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/autonoma_msgs
+[17.367s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs' for CMake module files
+[17.368s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs' for CMake config files
+[17.370s] Level 1:colcon.colcon_core.shell:create_environment_hook('autonoma_msgs', 'cmake_prefix_path')
+[17.397s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/hook/cmake_prefix_path.ps1'
+[17.398s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/hook/cmake_prefix_path.dsv'
+[17.398s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/hook/cmake_prefix_path.sh'
+[17.399s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs/lib'
+[17.399s] Level 1:colcon.colcon_core.shell:create_environment_hook('autonoma_msgs', 'ld_library_path_lib')
+[17.426s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/hook/ld_library_path_lib.ps1'
+[17.427s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/hook/ld_library_path_lib.dsv'
+[17.427s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/hook/ld_library_path_lib.sh'
+[17.428s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs/bin'
+[17.428s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs/lib/pkgconfig/autonoma_msgs.pc'
+[17.429s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs/lib/python3.10/site-packages'
+[17.429s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs/bin'
+[17.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/package.ps1'
+[17.456s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/package.dsv'
+[17.456s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/package.sh'
+[17.457s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/package.bash'
+[17.458s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/package.zsh'
+[17.458s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emre/gazi_ws/install/autonoma_msgs/share/colcon-core/packages/autonoma_msgs)
+[17.744s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(autonoma_msgs)
+[17.771s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs' for CMake module files
+[17.773s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs' for CMake config files
+[17.774s] Level 1:colcon.colcon_core.shell:create_environment_hook('autonoma_msgs', 'cmake_prefix_path')
+[17.800s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/hook/cmake_prefix_path.ps1'
+[17.801s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/hook/cmake_prefix_path.dsv'
+[17.801s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/hook/cmake_prefix_path.sh'
+[17.802s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs/lib'
+[17.802s] Level 1:colcon.colcon_core.shell:create_environment_hook('autonoma_msgs', 'ld_library_path_lib')
+[17.828s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/hook/ld_library_path_lib.ps1'
+[17.829s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/hook/ld_library_path_lib.dsv'
+[17.829s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/hook/ld_library_path_lib.sh'
+[17.830s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs/bin'
+[17.830s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs/lib/pkgconfig/autonoma_msgs.pc'
+[17.831s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs/lib/python3.10/site-packages'
+[17.831s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/autonoma_msgs/bin'
+[17.856s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/package.ps1'
+[17.857s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/package.dsv'
+[17.858s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/package.sh'
+[17.858s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/package.bash'
+[17.859s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/autonoma_msgs/share/autonoma_msgs/package.zsh'
+[17.860s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emre/gazi_ws/install/autonoma_msgs/share/colcon-core/packages/autonoma_msgs)
+[21.117s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emre/gazi_ws/build/vectornav_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/vectornav_msgs -- -j16 -l16
+[23.536s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emre/gazi_ws/build/vectornav_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/vectornav_msgs
+[23.842s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(vectornav_msgs)
+[23.852s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emre/gazi_ws/build/vectornav_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/vectornav_msgs
+[23.909s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs' for CMake module files
+[23.911s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs' for CMake config files
+[23.913s] Level 1:colcon.colcon_core.shell:create_environment_hook('vectornav_msgs', 'cmake_prefix_path')
+[23.961s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/hook/cmake_prefix_path.ps1'
+[23.962s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/hook/cmake_prefix_path.dsv'
+[23.962s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/hook/cmake_prefix_path.sh'
+[23.964s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs/lib'
+[23.964s] Level 1:colcon.colcon_core.shell:create_environment_hook('vectornav_msgs', 'ld_library_path_lib')
+[24.015s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/hook/ld_library_path_lib.ps1'
+[24.017s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/hook/ld_library_path_lib.dsv'
+[24.017s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/hook/ld_library_path_lib.sh'
+[24.018s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs/bin'
+[24.018s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs/lib/pkgconfig/vectornav_msgs.pc'
+[24.019s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs/lib/python3.10/site-packages'
+[24.019s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs/bin'
+[24.064s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/package.ps1'
+[24.066s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/package.dsv'
+[24.068s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/package.sh'
+[24.068s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/package.bash'
+[24.069s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/package.zsh'
+[24.070s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emre/gazi_ws/install/vectornav_msgs/share/colcon-core/packages/vectornav_msgs)
+[25.875s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(vectornav_msgs)
+[25.906s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs' for CMake module files
+[25.907s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs' for CMake config files
+[25.909s] Level 1:colcon.colcon_core.shell:create_environment_hook('vectornav_msgs', 'cmake_prefix_path')
+[25.938s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/hook/cmake_prefix_path.ps1'
+[25.939s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/hook/cmake_prefix_path.dsv'
+[25.940s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/hook/cmake_prefix_path.sh'
+[25.941s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs/lib'
+[25.941s] Level 1:colcon.colcon_core.shell:create_environment_hook('vectornav_msgs', 'ld_library_path_lib')
+[25.970s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/hook/ld_library_path_lib.ps1'
+[25.971s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/hook/ld_library_path_lib.dsv'
+[25.972s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/hook/ld_library_path_lib.sh'
+[25.973s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs/bin'
+[25.973s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs/lib/pkgconfig/vectornav_msgs.pc'
+[25.973s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs/lib/python3.10/site-packages'
+[25.974s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/vectornav_msgs/bin'
+[26.002s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/package.ps1'
+[26.003s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/package.dsv'
+[26.004s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/package.sh'
+[26.005s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/package.bash'
+[26.006s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/vectornav_msgs/share/vectornav_msgs/package.zsh'
+[26.006s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emre/gazi_ws/install/vectornav_msgs/share/colcon-core/packages/vectornav_msgs)
+[33.154s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emre/gazi_ws/build/novatel_oem7_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/emre/gazi_ws/build/novatel_oem7_msgs -- -j16 -l16
+[33.911s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emre/gazi_ws/build/novatel_oem7_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/novatel_oem7_msgs
+[34.130s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(novatel_oem7_msgs)
+[34.131s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emre/gazi_ws/build/novatel_oem7_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/emre/gazi_ws/build/novatel_oem7_msgs
+[34.142s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs' for CMake module files
+[34.143s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs' for CMake config files
+[34.144s] Level 1:colcon.colcon_core.shell:create_environment_hook('novatel_oem7_msgs', 'cmake_prefix_path')
+[34.157s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/hook/cmake_prefix_path.ps1'
+[34.158s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/hook/cmake_prefix_path.dsv'
+[34.158s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/hook/cmake_prefix_path.sh'
+[34.159s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs/lib'
+[34.159s] Level 1:colcon.colcon_core.shell:create_environment_hook('novatel_oem7_msgs', 'ld_library_path_lib')
+[34.172s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/hook/ld_library_path_lib.ps1'
+[34.173s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/hook/ld_library_path_lib.dsv'
+[34.173s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/hook/ld_library_path_lib.sh'
+[34.173s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs/bin'
+[34.173s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs/lib/pkgconfig/novatel_oem7_msgs.pc'
+[34.173s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs/lib/python3.10/site-packages'
+[34.174s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs/bin'
+[34.188s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/package.ps1'
+[34.189s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/package.dsv'
+[34.189s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/package.sh'
+[34.189s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/package.bash'
+[34.190s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/package.zsh'
+[34.190s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emre/gazi_ws/install/novatel_oem7_msgs/share/colcon-core/packages/novatel_oem7_msgs)
+[34.959s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(novatel_oem7_msgs)
+[34.972s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs' for CMake module files
+[34.973s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs' for CMake config files
+[34.974s] Level 1:colcon.colcon_core.shell:create_environment_hook('novatel_oem7_msgs', 'cmake_prefix_path')
+[34.986s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/hook/cmake_prefix_path.ps1'
+[34.987s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/hook/cmake_prefix_path.dsv'
+[34.987s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/hook/cmake_prefix_path.sh'
+[34.988s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs/lib'
+[34.988s] Level 1:colcon.colcon_core.shell:create_environment_hook('novatel_oem7_msgs', 'ld_library_path_lib')
+[35.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/hook/ld_library_path_lib.ps1'
+[35.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/hook/ld_library_path_lib.dsv'
+[35.001s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/hook/ld_library_path_lib.sh'
+[35.001s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs/bin'
+[35.001s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs/lib/pkgconfig/novatel_oem7_msgs.pc'
+[35.001s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs/lib/python3.10/site-packages'
+[35.002s] Level 1:colcon.colcon_core.environment:checking '/home/emre/gazi_ws/install/novatel_oem7_msgs/bin'
+[35.014s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/package.ps1'
+[35.015s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/package.dsv'
+[35.015s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/package.sh'
+[35.016s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/package.bash'
+[35.016s] INFO:colcon.colcon_core.shell:Creating package script '/home/emre/gazi_ws/install/novatel_oem7_msgs/share/novatel_oem7_msgs/package.zsh'
+[35.016s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emre/gazi_ws/install/novatel_oem7_msgs/share/colcon-core/packages/novatel_oem7_msgs)
+[35.017s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[35.017s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[35.017s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[35.017s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[35.037s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[35.037s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[35.037s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[35.052s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[35.064s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/emre/gazi_ws/install/local_setup.ps1'
+[35.065s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/emre/gazi_ws/install/_local_setup_util_ps1.py'
+[35.066s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/emre/gazi_ws/install/setup.ps1'
+[35.080s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/emre/gazi_ws/install/local_setup.sh'
+[35.080s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/emre/gazi_ws/install/_local_setup_util_sh.py'
+[35.081s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/emre/gazi_ws/install/setup.sh'
+[35.095s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/emre/gazi_ws/install/local_setup.bash'
+[35.095s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/emre/gazi_ws/install/setup.bash'
+[35.110s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/emre/gazi_ws/install/local_setup.zsh'
+[35.111s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/emre/gazi_ws/install/setup.zsh'
